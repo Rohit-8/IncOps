@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.incops/
+*.log
+.env
+.DS_Store
